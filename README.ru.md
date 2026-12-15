@@ -88,16 +88,14 @@ shohin_platform/
 │       ├── hooks/               # React-хуки
 │       └── pages/               # Публичные и admin-страницы
 │
-├── plaza/                       # ASP.NET Core сервер
-│   ├── Controllers/             # REST API
-│   ├── DTOs/                    # Объекты передачи данных
-│   ├── Data/                    # Контекст EF Core
-│   ├── Models/                  # Модели базы данных
-│   ├── Migrations/              # Миграции EF Core
-│   ├── Middleware/              # Доступ администратора и ошибки
-│   └── Program.cs               # Точка входа
-│
-└── SHOHIN_PLATFORM_CONTEXT.md   # Контекст и проектные решения
+└── plaza/                       # ASP.NET Core сервер
+    ├── Controllers/             # REST API
+    ├── DTOs/                    # Объекты передачи данных
+    ├── Data/                    # Контекст EF Core
+    ├── Models/                  # Модели базы данных
+    ├── Migrations/              # Миграции EF Core
+    ├── Middleware/              # Доступ администратора и ошибки
+    └── Program.cs               # Точка входа
 ```
 
 ## Сборка и запуск

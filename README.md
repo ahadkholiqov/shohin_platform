@@ -88,16 +88,14 @@ shohin_platform/
 │       ├── hooks/               # React hooks
 │       └── pages/               # Public and admin pages
 │
-├── plaza/                       # ASP.NET Core backend
-│   ├── Controllers/             # REST API endpoints
-│   ├── DTOs/                    # Data transfer objects
-│   ├── Data/                    # EF Core database context
-│   ├── Models/                  # Database entities
-│   ├── Migrations/              # EF Core migrations
-│   ├── Middleware/              # Access control and errors
-│   └── Program.cs               # Application entry point
-│
-└── SHOHIN_PLATFORM_CONTEXT.md   # Project context and design decisions
+└── plaza/                       # ASP.NET Core backend
+    ├── Controllers/             # REST API endpoints
+    ├── DTOs/                    # Data transfer objects
+    ├── Data/                    # EF Core database context
+    ├── Models/                  # Database entities
+    ├── Migrations/              # EF Core migrations
+    ├── Middleware/              # Access control and errors
+    └── Program.cs               # Application entry point
 ```
 
 ## Getting Started
